@@ -3,7 +3,7 @@
 
 package:
   name: r-sinaplot
-  version: {{ version|replace("-", "_") }}
+  version: '{{ version|replace("-", "_") }}'
 
 source:
   url:
@@ -12,7 +12,7 @@ source:
   sha256: 6832cdbaccfc3ad9c783a0e020a3b0b553d98502d03bdd6c3eb26dc91135d87d
 
 build:
-  number: 5
+  number: 6
   noarch: generic
   rpaths:
     - lib/R/lib/
